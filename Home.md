@@ -21,6 +21,8 @@ Acceptance criteria:
 Acceptance criteria:
 * Upon logging into the app with no tasks, a large button guides the user to the Add Task Form.
 
+![First Run](https://github.com/CMcManamon/task-reminder/blob/5a431b9113d7c18988d07962ebe06b3aee674df1/docs/images/first_run.png)
+
 ## **As a user, I want to add a task so that I can be reminded to do it in the future.**
 
 Acceptance criteria:
@@ -30,11 +32,35 @@ Acceptance criteria:
 * An acknowledgement notifies the user that the task was added successfully.
 * The form data is saved to the database for the user.
 
+![Add Task](https://github.com/CMcManamon/task-reminder/blob/5a431b9113d7c18988d07962ebe06b3aee674df1/docs/images/new_task.png)
+
 ## **As a user, I want the app to display my tasks so that I can plan ahead to do them.**
 
 Acceptance criteria:
 * Display user's list of tasks when the user logs in.
 * Each task shows the number of days/months/years until due.
+
+![Task List](https://github.com/CMcManamon/task-reminder/blob/5a431b9113d7c18988d07962ebe06b3aee674df1/docs/images/task_list.png)
+
+## **As a user, I want to mark a task as completed**
+
+Acceptance criteria:
+* User can swipe left on a task to display a set of options.
+* Selecting the swipe option to complete a task will prompt the user for confirmation.
+* User is notified that the task was completed successfuly.
+* If the task is marked as recurring, it will return to the list in its proper order by time.
+
+![Task Swipe](https://github.com/CMcManamon/task-reminder/blob/5a431b9113d7c18988d07962ebe06b3aee674df1/docs/images/task_swipe.png)
+![Task Complete](https://github.com/CMcManamon/task-reminder/blob/5a431b9113d7c18988d07962ebe06b3aee674df1/docs/images/task_complete.png)
+![Task List Post-Completion](https://github.com/CMcManamon/task-reminder/blob/5a431b9113d7c18988d07962ebe06b3aee674df1/docs/images/task_list_reorder.png)
+
+## **As a user, I want to delete a task from the list**
+
+Acceptance criteria:
+* User can swipe left on a task to display a set of options.
+* Selecting the swipe option to delete a task will prompt the user for confirmation.
+* The task is deleted from the database.
+* User will be notified that the deletion was successful.
 
 ## **As a user, I want the UI to identify overdue tasks so that I can prioritize them.**
 
